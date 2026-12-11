@@ -1,0 +1,83 @@
+1)
+Classify the following function as direct recursion or indirect recursion, and as single recursion or multiple recursion.
+Write the reason in one sentence.
+
+
+
+
+
+
+2)
+Decide whether the following function always terminates for every integer input.
+If it does not, give one example input for which it does not terminate.
+
+
+
+
+
+
+
+3)
+For the function g(x) above, compute g(7) by writing the recursive expansion process in at least 3 steps.
+
+
+
+4)
+For the following function h(x):
+
+
+(1) Compute h(20).
+(2) Briefly explain whether this function terminates for all integers x.
+
+
+
+5)
+For the function h(x) above, compute h(−4) and h(−1).
+
+
+
+
+
+6)
+For the function f(x, y), determine whether f(5, 1) terminates.
+If it does not, explain why by showing the recursive expansion.
+
+
+
+
+
+7) 
+State as clearly as possible the input conditions (e.g., ranges of x, y) under which the function f(x, y) will terminate.
+(Assume integer inputs.)
+
+
+
+8) 
+Using two functions E(n) and O(n), define an indirect-recursive method to determine whether n ≥ 0 is even or odd.
+Include base cases.
+Each function must call the other only once.
+
+
+
+
+
+9) 
+The following function causes infinite recursion.
+Fix it with one minimal modification so that it terminates for all n ≥ 0.
+
+
+
+
+
+
+
+
+
+10)
+For a square with side length s, repeat the following process:
+Stop if s < 2.
+Divide into 4 equal squares, shade 1 of them, and repeat the process on the remaining 3 squares.
+
+(1) Let A(s) be the shaded area. Write a recurrence relation for A(s).
+(2) Compute A(16).
+
